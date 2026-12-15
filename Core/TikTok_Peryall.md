@@ -67,3 +67,11 @@ Lecture : le style 4 gagne nettement, mais sur une seule vidéo (et la vidéo so
 | 11 | 7718112211033427230 | 144 k | Is it too late for my hairline? (homme) |
 | 12 | 7712531865520934157 | 2,9 M | Can hair really grow back after braids? (femme) |
 Plan final avec le flacon Viorine : zoom sur la personne au lieu de couper le résultat (Day 90). Encore disponibles : 7717725645404491038 (homme), 7712985223419399437 (femme, edges).
+
+## Turmeric Glow Pads — lot du 2026-12-15 (2 vidéos, style 4 commentaire)
+Produit boutique : Turmeric Glow Pads™ (pot « Kojic Acid & Turmeric Cleansing Pads 50 pads » + disque jaune). Sources trouvées via les pages TikTok « discover » turmeric (20 candidates, aucune déjà sur @peryall).
+| Fichier | Source | Contenu | Accroche | Coupes |
+|---|---|---|---|---|
+| peryal_turmeric_01 | 7663745684453051678 (@itstiffanylenora) | Femme noire, transformation « 6 mois plus tard » | « Do these pads really fade dark spots? 🤔 » | Marque « Plantifique » citée (4,15–7,38 s) coupée, passage 16,25–21,14 s coupé, fin coupée à 31,58 s (pot Plantifique orange) |
+| peryal_turmeric_02 | 7657186284099751190 (@rshairandbeauty) | Femme noire, avant/après 2 semaines | « How long before you saw a difference? 👀 » | Fin coupée à 22,62 s (pot Plantifique à partir de ~27 s), son +10 dB |
+Voix d'origine conservée (pas de boucle audio), carte A turmeric sans prix.

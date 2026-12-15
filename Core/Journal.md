@@ -162,3 +162,4 @@
 - 2026-11-24 — Lot batana ajusté à la demande de l'entrepreneur : au moins 3 vidéos de femmes sur 10 (04, 07, 08 remplacées). Préférence notée dans Core/TikTok_Peryall.md.
 - 2026-11-24 — 10 vidéos batana Gambie montées (accroche styles 1/3/4/6 en test, carte de fin A MOOYAM sans prix, plans Viorine coupés). Le produit vendu est MOOYAM Batana Oil (boutique peryalgambie.myshopify.com), pas Viorine. À mesurer après 48 h de publication.
 - 2026-12-15 — Test d'accroches peryall : style « réponse à un commentaire » (vidéo 01) à 262,6 k vues, loin devant les autres (54 k max). 2 nouvelles vidéos batana montées dans ce style (11 homme, 12 femme), plans Viorine sortis du cadre par zoom.
+- 2026-12-15 — 2 vidéos Turmeric Glow Pads montées pour @peryall (sources trouvées sur TikTok discover, femmes noires, avant/après) : accroche style commentaire, carte A turmeric sans prix, marque concurrente Plantifique coupée (voix et pot).
