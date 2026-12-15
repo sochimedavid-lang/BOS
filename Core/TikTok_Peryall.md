@@ -46,3 +46,24 @@ Par lot de 10 : majorité d'hommes, mais au moins 3 vidéos de femmes.
 | 07 | 6 Alerte | STOP SCROLLING / IF YOUR EDGES ARE THINNING |
 Montage : plan final Viorine coupé, carte A (ORDER NOW, Tap the link in bio, Cash on delivery, Available in Gambia), 1080x1920, 30 i/s. Sources : Output/tiktok-peryall/batana-gambie/.
 Ne pas réutiliser 7641558482876960031 (la voix dit « Viorine oil »).
+
+## Résultats du test d'accroches (relevé le 2026-12-15, vues sur @peryall)
+8 des 10 vidéos publiées (05 et 10 pas encore en ligne).
+| Vidéo | Style | Vues |
+|---|---|---|
+| 01 | 4 Commentaire | **262,6 k** |
+| 03 | 1 Bandeau | 53,8 k |
+| 04 | 3 Stickers | 34,6 k |
+| 09 | 3 Stickers | 30,7 k |
+| 07 | 6 Alerte | 19,5 k |
+| 06 | 6 Alerte | 13,9 k |
+| 08 | 1 Bandeau | 6,1 k |
+| 02 | 1 Bandeau | 1,7 k |
+Lecture : le style 4 gagne nettement, mais sur une seule vidéo (et la vidéo source la plus forte, 4,3 M chez Viorine). À confirmer avec 05, 10, 11 et 12 (toutes en style 4).
+
+## Lot du 2026-12-15 — 2 vidéos, style 4 (commentaire)
+| # | ID Viorine | Vues chez Viorine | Accroche |
+|---|---|---|---|
+| 11 | 7718112211033427230 | 144 k | Is it too late for my hairline? (homme) |
+| 12 | 7712531865520934157 | 2,9 M | Can hair really grow back after braids? (femme) |
+Plan final avec le flacon Viorine : zoom sur la personne au lieu de couper le résultat (Day 90). Encore disponibles : 7717725645404491038 (homme), 7712985223419399437 (femme, edges).
