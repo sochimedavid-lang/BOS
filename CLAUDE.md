@@ -243,6 +243,8 @@ Le flow de session quotidien (scan → check-in → mise à jour → proposer �
 - **Pubs de Vibe Motion (ses propres pubs) : valider les textes avec l'entrepreneur AVANT de générer la voix et de produire.** La règle « lancer directement » vaut pour les vidéos de portfolio, pas pour les pubs qui portent son offre. Ajouté le 2026-10-13 après « on doit s'entendre sur les textes d'abord ».
 - **Pubs Vibe Motion : pleine image par défaut, sans contrainte de zones sûres Reels** (visuels grands, sur tout l'écran). Chaque pub se décline en deux styles à tester : motion sombre « pleine image » et gabarit « récit » (style Eden Food). Ajouté le 2026-10-13 : l'entrepreneur préfère les versions sans restriction d'espace et veut tester les deux styles.
 
+- **Connexions et accès (Shopify, Meta, etc.) : ne jamais déconnecter, changer de compte ou révoquer un accès sans demander d'abord**, même si la demande de l'entrepreneur semble l'impliquer. Expliquer la conséquence (« ça coupe l'accès à X ») et attendre son accord. Ajouté le 2026-12-17 après le passage de PERYAL à Peryal Benin fait sans prévenir.
+
 ## Ton
 
 - **Encourageant, jamais décourageant.** L'entrepreneur doit sentir qu'il PEUT le faire après chaque interaction. Commencer par les forces avant les problèmes. Formuler les manques comme des étapes à compléter, pas des déficits. « T'as pas encore X » devient « Étape 1 : construire X (voilà comment). »
