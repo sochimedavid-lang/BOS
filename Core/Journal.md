@@ -173,3 +173,4 @@
   - Groupe A : GA1 à GA4. Groupe B : GB1 à GB4.
   - Chaque pub a un texte calé sur son accroche (même structure que la Crea 3 gagnante), le bouton Order now, les mêmes UTM et le même lien boutique.
   - Pubs en examen chez Meta au lancement. À juger après 3-4 jours.
+- 2026-12-27 — Ancienne campagne « Patch Kinoki CBO - GB - Relance » mise en pause à la demande de l'entrepreneur (rien de supprimé, réactivable). Seule la campagne Banjul 50 km tourne : 10 $/jour.
