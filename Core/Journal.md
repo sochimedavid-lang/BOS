@@ -175,3 +175,7 @@
   - Pubs en examen chez Meta au lancement. À juger après 3-4 jours.
 - 2026-12-27 — Ancienne campagne « Patch Kinoki CBO - GB - Relance » mise en pause à la demande de l'entrepreneur (rien de supprimé, réactivable). Seule la campagne Banjul 50 km tourne : 10 $/jour.
 - 2026-12-27 — Crea 3 « vitalité homme » (la gagnante, ~0,77 $/achat) ajoutée au groupe A de la campagne Banjul 50 km, avec sa vidéo et ses textes d'origine. Elle sert de base de comparaison pour les 8 nouvelles vidéos.
+- 2026-12-27 — Kinoki : les 5 voix de synthèse (GA4, GB1, GB2, GB3, GB4) refaites sur ElevenLabs après recharge des crédits, en une prise continue par pub (voix Mgbeke, Chelsea, Emily E., Tobi, Osayuwamen).
+  - Montages recalés sur les nouvelles voix, plus lentes : les pubs passent à 26-33 s.
+  - GB3 : un plan de 0,5 s montrait un paquet concurrent (Sole Serenity / NeuroEase). Il est coupé.
+  - Campagne Banjul 50 km : les 5 versions v2 sont publiées (en examen Meta) et les 5 anciennes sont en pause, rien de supprimé. Budget inchangé : 10 $/jour.
