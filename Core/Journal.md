@@ -167,3 +167,9 @@
   - les textes à l'écran effacés (FR, ES, marques Verdora / Sole Serenity / NeuroEase), les plans des paquets concurrents coupés et des plans du paquet Kinoki ajoutés.
 
   Voix : ElevenLabs à court de crédits après 3 voix (GA1, GA2, GA3). Les 5 autres (GA4, GB1, GB2, GB3, GB4) sont faites avec une voix de synthèse gratuite (Kokoro), moins expressive, à refaire sur ElevenLabs quand les crédits reviennent.
+- 2026-12-27 — Kinoki : nouvelle campagne Meta « Kinoki CBO - Banjul 50km - 8 montages 27-12 » (id 120250534791200208), publiée et active.
+  - Réglages : achats sur le site, 10 $/jour au niveau de la campagne.
+  - Ciblage : rayon de 50 km autour de Banjul, Sénégal exclu, Advantage+ audience et placements automatiques.
+  - Groupe A : GA1 à GA4. Groupe B : GB1 à GB4.
+  - Chaque pub a un texte calé sur son accroche (même structure que la Crea 3 gagnante), le bouton Order now, les mêmes UTM et le même lien boutique.
+  - Pubs en examen chez Meta au lancement. À juger après 3-4 jours.
